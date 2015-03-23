@@ -1,5 +1,2 @@
-# Git flow
-
-http://nvie.com/posts/a-successful-git-branching-model/
-
-Shortly described here: http://blogpro.toutantic.net/2012/01/02/another-git-branching-model/
+1. [Git flow](https://github.com/monitool/docs/wiki/Git-flow)
+2. [Frontend design](https://github.com/monitool/docs/wiki/Frontend-design)
