@@ -10,3 +10,5 @@ Mockups:
 ![Dashboard](http://s9.postimg.org/3ogrbtkfz/Dashboard.png)
 ![Complex Dashboard Create](http://s9.postimg.org/7ia7kz1rz/Complex_Dashboard_Create.png)
 ![Hostname details](http://s9.postimg.org/3kmxvkeyn/Hostname_Details.png)
+![Signup](http://s12.postimg.org/kjvkk33tp/mock_signup.png)
+![Signin](http://s12.postimg.org/71oo7srod/mock_singin.png)
