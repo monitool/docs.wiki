@@ -1,16 +1,16 @@
-Requirements:
+**Requirements:**
 
 Apache Maven 3.1 or above
 
 Java 1.7 or above
 
-Building:
+**Building:**
 
 To build sensor application execute following command in sensors directory (where pom.xml file is placed):
 
 `mvn clean install`
 
-Running:
+**Running:**
 
 To run sensor application execute following command in sensors directory (where pom.xml file is placed):
 
