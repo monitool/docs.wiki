@@ -5,3 +5,4 @@
 5. [Analysis of customer reqiurements] (https://github.com/monitool/docs/wiki/Analysis-of-customer-requirements)
 6. [Deployment procedure](https://github.com/monitool/docs/wiki/Deployment-procedure)
 7. [Automatic client] (https://github.com/monitool/docs/wiki/Automatic-client)
+8. [Sensors bulid and run] (https://github.com/monitool/docs/wiki/Sensors-build-and-run)
