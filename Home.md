@@ -6,3 +6,4 @@
 6. [Deployment procedure](https://github.com/monitool/docs/wiki/Deployment-procedure)
 7. [Automatic client] (https://github.com/monitool/docs/wiki/Automatic-client)
 8. [Sensors bulid and run] (https://github.com/monitool/docs/wiki/Sensors-build-and-run)
+9. [Loopback framework description] (https://github.com/monitool/docs/wiki/Loopback-framework)
