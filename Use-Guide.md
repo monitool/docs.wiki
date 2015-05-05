@@ -31,20 +31,20 @@ Under these tables there are buttons to change data page shown in active table (
 ![Dashboard - simple measurement](http://fotoo.pl//out.php?i=986656_scr4a-1.png)
 
 To the right of these tables there are panel where you can find one or two forms which can be changed using buttons above them (5.1, 6.1). Number of forms depends on which table is active – when table with simple measurement is active there is only one form used to filter data shown in that table, otherwise you can see two buttons, first used to filter table data and second to show panel with form to create new complex measurement. 
-Searching form consist of input to type name or fragment of name (5.2) of host which you looking for and selectable list (5.3) of all hosts where you can select one which you want. If you are searching simple data you will see also two input with calendar icons (5.4, 5.5) which  allow you to chose range of date for searching and checkbox (5.6) checking which causes that todays date will be upper bound of date range. After typing or selecting host to get desirable data you should push the button with label 'Search' (5.7). 
+Searching form consist of input to type name or fragment of name (5.2) of host which you looking for and selectable list (5.3) of all hosts where you can select one which you want. If you are searching simple data you will see also two input with calendar icons (5.4, 5.5) which allow you to choose range of date for searching and checkbox (5.6) checking which causes that today's date will be upper bound of date range. After typing or selecting host to get desirable data you should push the button with label 'Search' (5.7). 
 
 ![Dashboard - complex measurement](http://fotoo.pl//out.php?i=986655_scr5.png)
 
 When you want to create complex measurement you should click 'Create complex stat' button (6.1) to show appropriate form. In this form you must select host (6.2) from which data will be used to calculate measurement, name (6.3), period (6.4) and interval (6.5) of new measurement. Confirm creation of new complex measurement by clicking 'Create' button (6.6).
-Each row in both data table contains button with eye icon (5.8, 6.8), it is used to go to page with detaild information about sensor related to selected row. In addition to this button in table with complex measurement you can see button with trash icon (6.7), but only if related measurement was created by you. This button allows you to delete complex measurement.
+Each row in both data table contains button with eye icon (5.8, 6.8), it is used to go to page with detailed information about sensor related to selected row. In addition to this button in table with complex measurement you can see button with trash icon (6.7), but only if related measurement was created by you. This button allows you to delete complex measurement.
 
 ![Simple measurement detail](http://fotoo.pl//out.php?i=986654_scr7.png)
 
 Button with eye icon in base measurement (5.8) redirecting you to page where you can find table (7.1), almost the same as on previous page, containing components load and date of measurement. There is also form to filter data with selectable host list (7.2), two calendar inputs (7.3, 7.4) to select date range, checkbox (7.5) to make today date upper bound of range and 'Search' button (7.6).
 Under search form there is panel with three buttons (7.7) and chart (7.8). Buttons are used to change data shown on the chart between usage of cpu, memory and disk. 
-In right top corrner, under 'Logout' button, you can find button with 'x' symbol (7.9) which redirect you back to previous page.
+In right top corner, under 'Logout' button, you can find button with 'x' symbol (7.9) which redirect you back to previous page.
 
 ![Complex measurement detail](http://fotoo.pl//out.php?i=986652_scr9.png)
 
-When you click button with eye in complex measurement table you will be redirecting to similar page, but instead of filtering form you will see measurement details such as name, period and interval. Everything else is the same as on simple measurement datail page.
+When you click button with eye in complex measurement table you will be redirecting to similar page, but instead of filtering form you will see measurement details such as name, period and interval. Everything else is the same as on simple measurement detail page.
 Data in charts and tables on both detailed pages are refreshed every 5 second.
