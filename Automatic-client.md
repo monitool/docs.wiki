@@ -2,11 +2,11 @@ Automatic client is console application giving information about ten computers w
 Application continuously refreshes data and detects changes in sensors list - new sensors registered to Monitor are added and sensors which stop sending data are omitted.
 
 Example of configuration file:
-`<?xml version="1.0"?>
-<monitors>
-	<monitor>
-		<url>http://monitool.herokuapp.com:80/api/</url>
-		<email>autoclient@monitool.com</email>
-		<password>autoclient</password>
-	</monitor>
-</monitors>`
+>\<?xml version="1.0"?>
+>\<monitors>
+>	\<monitor>
+>		\<url>http://monitool.herokuapp.com:80/api/</url>
+>		\<email>autoclient@monitool.com</email>
+>		\<password>autoclient</password>
+>	\</monitor>
+>\</monitors>
