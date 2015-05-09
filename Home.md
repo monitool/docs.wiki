@@ -8,3 +8,4 @@
 8. [Sensors bulid and run] (https://github.com/monitool/docs/wiki/Sensors-build-and-run)
 9. [Loopback framework description] (https://github.com/monitool/docs/wiki/Loopback-framework)
 10. [Getting started GUI project] (https://github.com/monitool/docs/wiki/Getting-started-GUI-project)
+11 [Use-Guide] (https://github.com/monitool/docs/wiki/Use-Guide)
